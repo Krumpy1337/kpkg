@@ -1,15 +1,13 @@
 # kpkg
 
-Package manager and repository generator for kOS (`pkg.krumpy.xyz`).
+Package manager client and static repo generator for kOS (`pkg.krumpy.xyz`).
 
-## Layout
+- `client/kpkg.k`: HTTP/TCP client (`update`, `list`, `install`, `upgrade`, `repo`)
+- `server/kpkg-gen.py`: generates `index.txt`, `packages.json`, and the web UI
+- `server/meta.json`: package metadata
+- `server/setup-arch-kpkg.sh`: Arch nginx host setup
 
-- `client/kpkg.k` — HTTP/TCP package client for kOS (`update`, `list`, `install`, `upgrade`, `repo`)
-- `server/kpkg-gen.py` — static repository index, JSON manifest, and web UI generator
-- `server/meta.json` — package metadata
-- `server/setup-arch-kpkg.sh` — Arch Linux nginx host setup
-
-## Usage inside kOS
+Quick commands in kOS:
 
 ```sh
 kpkg update
